@@ -1,0 +1,3 @@
+# WORKLOG — MONITOR
+
+- 2026-12-14 | GPT-6.2 | `docs/continuation-2026-12-14` → documentation seule | blocked: confirmation propriétaire du périmètre et des ressources de production | Reprise indépendante après constat que FESTIICE est déjà réservé par les PR #5/#6. Audit MONITOR : `main` = `6b89d0eb094113db8be22e2dcb1e743ca33f8d5d`, README seul, aucun code, aucun workflow, aucune PR; issue #1 ouverte. Notes Drive canoniques relues. Création d'une relève documentaire et de gates, sans code ni changement de production. | Matt/opérateur : confirmer le périmètre, le domaine canonique, le service Coolify, la ressource PostgreSQL et le dossier Drive maître; ensuite seulement implémenter et certifier en environnement isolé.
