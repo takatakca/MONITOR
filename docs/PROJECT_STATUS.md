@@ -12,7 +12,7 @@
 - Le dépôt n'a donc pas de version applicative ou de production que cette session puisse certifier.
 
 ## Notes Drive relues
-- `MONITOR — Journal de reprise — 2026-12-11 (Taktak)`, document ID `1eiXf_neDPYgsKZEYQ_TzYo7mAct5s5Ti_N57HHGGWWI`, modifié le 14 décembre 2026 à 02:54 HNE (07:54 UTC).
+- `MONITOR — Journal de reprise — 2026-12-11 (Taktak)`, document ID `1eiXf_neDPYgsKZEYQ_TzYo7mAct5s5Ti_N57HHGGWWI`, relu puis actualisé le 14 décembre 2026 à 08:46 HNE (13:46 UTC); relecture après écriture confirmée.
 - `MONITOR — Journal de finalisation — 2026-12-09`, document ID `1HpDwLNPdAuBN-bRohtznV2M3XRynF7Ybqdw6lAOQHHs`.
 - Les notes signalent neuf dossiers Drive homonymes; l'attribution du document « System Monitoring & Incident Management » et le dossier maître restent non confirmés.
 - Le service Coolify, la base PostgreSQL, le domaine et le périmètre final restent à confirmer par le propriétaire. La clé de service Supabase est une action propriétaire et ne doit jamais être demandée ou copiée dans le dépôt/chat.
